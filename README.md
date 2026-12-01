@@ -1,130 +1,58 @@
-<div align="center">
+## Delivery pipeline
 
-```
-██████╗ ██╗███████╗██╗  ██╗ █████╗ ██████╗
-██╔══██╗██║██╔════╝██║  ██║██╔══██╗██╔══██╗
-██████╔╝██║███████╗███████║███████║██████╔╝
-██╔══██╗██║╚════██║██╔══██║██╔══██║██╔══██╗
-██║  ██║██║███████║██║  ██║██║  ██║██████╔╝
-╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝
-```
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=code-cool-2006"><img src="https://www.gitskins.com/api/section/hero?username=code-cool-2006&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182938374%3Fu%3D5d28984d6cafd9fde67618f3c43b7c595b87701a%26v%3D4" alt="code-cool-2006 hero visual" /></a>
+</p>
 
-### `> Full Stack developer` · `> GEN AI EXCHANGE HACKATHON WINNER` · `> AI/ML explorer`
+**Rishab Chavadar** · Frontend or full-stack engineer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=0891B2&center=true&vCenter=true&width=500&lines=React+%7C+React+Native+%7C+Node.js;Express.js+%7C+MongoDB+%7C+NeonDB;Building+things+that+matter.;Open+to+AI+%2F+ML+collaborations.)](https://git.io/typing-svg)
+## Operating principles
 
-</div>
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = India
+PUBLIC_REPOS = 56
+COMMUNITY   = 27 followers</code></pre>
 
----
+JavaScript Full Stack Developer  
+Open to collaborate on AI/ML Projects
 
-## `whoami`
+## Uptime in motion
 
-```js
-const rishab = {
-  name:       "Rishab Chavadar",
-  role:       "React Developer & Full-Stack Enthusiast",
-  location:   "Belagavi, Karnataka 🇮🇳",
-  learning:   ["Full Stack Development", "AI/ML"],
-  collab:     "Open to  Web dev and AI/ML projects",
-  contact:    "rchavadar@gmail.com",
-  portfolio:  "https://portfolio-v2-tan-two-54.vercel.app/",
-};
-```
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=code-cool-2006&theme=github-dark" alt="code-cool-2006 contribution activity" />
+</p>
 
----
-## `git.stats()`
+## Service signals
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=code-cool-2006&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182938374%3Fu%3D5d28984d6cafd9fde67618f3c43b7c595b87701a%26v%3D4" alt="code-cool-2006 stats visual" />
+</p>
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Code-Cool-2006&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+<p><code>593 contributions</code> · <code>1 day streak</code></p>
 
-<br/>
+## Infrastructure shipped
 
-<a href="http://www.github.com/Code-Cool-2006">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Code-Cool-2006&show_icons=true&hide=contribs&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0d1117&hide_border=true&show_icons=true&rank_icon=github" />
-</a>
-<a href="https://github.com/Code-Cool-2006">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Code-Cool-2006&langs_count=8&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=0d1117&hide_border=true&locale=en&layout=compact" />
-</a>
+- **[Gemini_ChatBot](https://github.com/Code-Cool-2006/Gemini_ChatBot)** — Used Gemini API to make a Chatbot · ⭐ 1
+- **[Web-Development-Projects](https://github.com/Code-Cool-2006/Web-Development-Projects)** — Featured public work · ⭐ 0
+- **[Brandverse](https://github.com/Code-Cool-2006/Brandverse)** — Featured public work · ⭐ 0
+- **[Proud_INDIA_Promoters](https://github.com/Code-Cool-2006/Proud_INDIA_Promoters)** — Featured public work · ⭐ 0
+- **[InvictusPro](https://github.com/Code-Cool-2006/InvictusPro)** — Featured public work · ⭐ 0
+- **[metadatahack](https://github.com/samarth071/metadatahack)** — Featured public work · ⭐ 1
 
-<br/>
+## Platform toolkit
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Code-Cool-2006&theme=dark&hide_border=true&ring=0891b2&fire=0891b2&currStreakLabel=0891b2&background=0d1117)](https://git.io/streak-stats)
+<p><code>code-cool-2006@github:~$ toolbox --list</code></p>
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=code-cool-2006&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182938374%3Fu%3D5d28984d6cafd9fde67618f3c43b7c595b87701a%26v%3D4" alt="code-cool-2006 stack visual" />
+</p>
 
+## Keep it moving
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=code-cool-2006&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182938374%3Fu%3D5d28984d6cafd9fde67618f3c43b7c595b87701a%26v%3D4" alt="code-cool-2006 social visual" />
+</p>
 
-## `tech.stack()`
+<a href="https://github.com/code-cool-2006">GitHub</a> · <a href="https://portfolio-v2-tan-two-54.vercel.app/">Website</a>
 
-<div align="center">
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React%20Native-%2361DAFB.svg?style=flat-square&logo=react&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2306B6D4.svg?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23000000.svg?style=flat-square&logo=express&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=flat-square&logo=firebase&logoColor=black)
-
-**Databases**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=flat-square&logo=mongodb&logoColor=white)
-![NeonDB](https://img.shields.io/badge/NeonDB-%2300E699.svg?style=flat-square&logo=neon&logoColor=black)
-
-**Tools & Languages**
-
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
-
-</div>
-
----
-
-## `projects.highlight()`
-
-| Project | What it does | Stack |
-|---|---|---|
-| 🏛️ **[Samvidhan Setu](https://samvidhan-setu.vercel.app)** | Local legislature awareness platform for citizens | React, Firebase |
-| 🤖 **[Gemini ChatBot](https://github.com/Code-Cool-2006/Gemini_ChatBot)** | AI chatbot powered by Google Gemini API | React, Gemini |
-| 🌾 **[Agri-Connect](https://github.com/Code-Cool-2006/Agri-Connect)** | Farmer–buyer marketplace with real-time updates | React, Firebase |
-| 🚀 **[Gen-AI Challenge](https://github.com/Code-Cool-2006/Gen-AI-Challenge)** | National-level GenAI hackathon submission | React.js, AI |
-| 🎨 **[Brandverse](https://github.com/Code-Cool-2006/Brandverse)** | AI-driven brand identity generator | React, AI APIs |
-
----
-
-
-## `connect.with(me)`
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-v2-tan-two-54.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-0891b2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Code-Cool-2006)
-[![Email](https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rchavadar@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-```
-// currently building: samvidhan-setu.vercel.app
-// open to: AI/ML collabs, full-stack projects, hackathons
-// status: always_learning = true
-```
-
-![Profile Views](https://komarev.com/ghpvc/?username=Code-Cool-2006&color=0891b2&style=flat-square&label=profile+views)
-
-</div>
+<p align="center"><sub>Rishab Chavadar · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=code-cool-2006">GitSkins</a></sub></p>
